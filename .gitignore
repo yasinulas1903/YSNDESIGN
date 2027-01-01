@@ -1,0 +1,26 @@
+# Bağımlılıklar ve derleme çıktıları
+node_modules/
+dist/
+.vite/
+
+# Ortam değişkenleri ve gizli anahtarlar
+.env
+.env.local
+.env.*.local
+
+# İşletim sistemi ve editör dosyaları
+.DS_Store
+Thumbs.db
+*.log
+npm-debug.log*
+.vscode/*
+!.vscode/extensions.json
+.idea/
+
+# Geçici test ve önbellek dizinleri
+coverage/
+tmp/
+out/
+
+# Antigravity kaynak kopyası
+_original/

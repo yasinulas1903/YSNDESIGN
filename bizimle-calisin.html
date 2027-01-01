@@ -1,0 +1,424 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Bizimle Çalışın — Yetenek Ağı &amp; Kariyer — YSNDESİGN</title>
+  <meta name="description" content="YSNDESİGN bağımsız uzman ve kariyer ağı: Tasarım sistemleri mimarları, kıdemli ön yüz mühendisleri ve etkileşim tasarımcıları için açık iş birliği rolleri.">
+  <meta name="theme-color" content="#161514">
+  <meta property="og:type" content="website">
+  <meta property="og:locale" content="tr_TR">
+  <meta property="og:site_name" content="YSNDESİGN">
+  <meta property="og:title" content="Bizimle Çalışın — Yetenek Ağı & Kariyer — YSNDESİGN">
+  <meta property="og:description" content="Temiz kod ve kasıtlı minimalizm tutkusunu paylaşan tasarım mühendisleriyle proje bazlı ve sürekli iş birlikleri.">
+  <meta property="og:image" content="./og-cover.svg">
+  <link rel="icon" type="image/svg+xml" href="./favicon.svg">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500;600;700&family=Newsreader:ital,opsz,wght@1,6..72,400;1,6..72,500&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <script>
+    (function () {
+      try {
+        var t = localStorage.getItem('ysndesign-theme');
+        if (t === 'dark' || (!t && window.matchMedia('(prefers-color-scheme: dark)').matches)) {
+          document.documentElement.dataset.theme = 'dark';
+        }
+      } catch (e) {}
+    })();
+  </script>
+  <link rel="stylesheet" href="/src/styles/main.css">
+</head>
+<body>
+  <a href="#ana-icerik" class="skip-link">Ana içeriğe atla</a>
+
+  <header class="site-header">
+    <div class="shell site-header__inner">
+      <a href="index.html" class="brand-mark" aria-label="YSNDESİGN Anasayfa">
+        <span class="brand-mark__glyph" aria-hidden="true">Y</span>
+        <span>YSNDESİGN</span>
+        <span class="brand-mark__sub">ARAYÜZ &amp; SİSTEM MİMARİSİ</span>
+      </a>
+
+      <nav class="primary-nav" aria-label="Ana navigasyon">
+        <a href="index.html" class="primary-nav__link">Anasayfa</a>
+        <a href="projelerimiz.html" class="primary-nav__link">Projelerimiz</a>
+        <a href="hizmetler.html" class="primary-nav__link">Hizmetler</a>
+        <a href="hakkimizda.html" class="primary-nav__link">Hakkımızda</a>
+        <a href="bizimle-calisin.html" class="primary-nav__link" aria-current="page">Bizimle Çalışın</a>
+        <a href="iletisim.html" class="primary-nav__link">İletişim</a>
+      </nav>
+
+      <div class="header-actions">
+        <button type="button" class="icon-control" data-theme-toggle aria-label="Temayı değiştir" aria-pressed="false">
+          <svg class="theme-icon-moon" width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+            <path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"/>
+          </svg>
+          <svg class="theme-icon-sun" width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+            <circle cx="12" cy="12" r="5"/>
+            <path d="M12 1v2M12 21v2M4.22 4.22l1.42 1.42M18.36 18.36l1.42 1.42M1 12h2M21 12h2M4.22 19.78l1.42-1.42M18.36 5.64l1.42-1.42"/>
+          </svg>
+        </button>
+        <a href="iletisim.html#teklif-formu" class="btn btn--primary btn--sm">Proje Başlat</a>
+        <button type="button" class="icon-control mobile-menu-trigger" aria-label="Menüyü aç" aria-expanded="false" aria-controls="mobil-nav-cekmecesi">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+            <path d="M3 6h18M3 12h18M3 18h18"/>
+          </svg>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <div class="mobile-nav-backdrop" aria-hidden="true"></div>
+  <aside id="mobil-nav-cekmecesi" class="mobile-nav-drawer" aria-label="Mobil menü" aria-hidden="true">
+    <div>
+      <div class="mobile-nav-drawer__top">
+        <span class="t-mono" style="font-weight: 700;">YSNDESİGN · DİZİN</span>
+        <button type="button" class="icon-control" data-mobile-close aria-label="Menüyü kapat">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+            <path d="M18 6L6 18M6 6l12 12"/>
+          </svg>
+        </button>
+      </div>
+      <ul class="mobile-nav-list">
+        <li><a href="index.html"><span>Anasayfa</span><span class="t-mono">01</span></a></li>
+        <li><a href="projelerimiz.html"><span>Projelerimiz</span><span class="t-mono">02</span></a></li>
+        <li><a href="hizmetler.html"><span>Hizmetler &amp; Simülatör</span><span class="t-mono">03</span></a></li>
+        <li><a href="hakkimizda.html"><span>Hakkımızda</span><span class="t-mono">04</span></a></li>
+        <li><a href="bizimle-calisin.html" aria-current="page"><span>Bizimle Çalışın</span><span class="t-mono">05</span></a></li>
+        <li><a href="iletisim.html"><span>İletişim &amp; Teklif</span><span class="t-mono">06</span></a></li>
+      </ul>
+    </div>
+    <div style="display: flex; flex-direction: column; gap: 0.75rem;">
+      <div class="status-pill" data-studio-status>
+        <span class="status-pill__dot" aria-hidden="true"></span>
+        <span data-studio-status-text>IST --:-- · Stüdyo Durumu</span>
+      </div>
+      <a href="iletisim.html#teklif-formu" class="btn btn--signal" style="width: 100%;">Teknik Brif Oluştur &rarr;</a>
+    </div>
+  </aside>
+
+  <main id="ana-icerik">
+    <!-- Başlık + Müşteri Yönlendirme Bandı -->
+    <section class="editorial-section--tight">
+      <div class="shell">
+        <span class="spec-kicker">KARİYER &amp; BAĞIMSIZ UZMAN AĞI</span>
+        <div class="section-header-split" style="margin-top: 0.75rem; margin-bottom: 1.5rem;">
+          <h1 class="t-h1">
+            Zanaatine takıntılı <span class="t-serif-accent">üreticilerle</span> çalışıyoruz.
+          </h1>
+          <p class="t-lead">
+            YSNDESİGN kalabalık toplantı takvimleriyle değil, asenkron derin odak ve yüksek mühendislik otonomisiyle çalışır. Detaylara önem veren ön yüz mimarları ve sistem tasarımcılarıyla sprint bazlı veya sürekli iş birlikleri kuruyoruz.
+          </p>
+        </div>
+
+        <div style="padding: 1rem 1.25rem; background-color: var(--surface-sheet); border: 1px solid var(--border-hairline); display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 0.75rem;">
+          <span style="font-size: 0.9rem; color: var(--ink-secondary);">
+            <strong style="color: var(--ink-primary);">Yeni bir müşteri projesi mi başlatmak istiyorsunuz?</strong> Kapsam ve teklif taleplerini İletişim &amp; Brif masamızdan yönetiyoruz.
+          </span>
+          <a href="iletisim.html#teklif-formu" class="btn btn--outline btn--sm">Müşteri Teklif Formuna Git &rarr;</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- Çalışma Kültürümüz -->
+    <section class="editorial-section">
+      <div class="shell">
+        <div class="section-header-split">
+          <div>
+            <span class="spec-kicker">01 · ÇALIŞMA PROTOKOLÜ</span>
+            <h2 class="t-h2" style="margin-top: 0.65rem;">Stüdyo içinde nasıl üretiyoruz?</h2>
+          </div>
+          <p class="t-body">
+            Mikro-yönetim yerine net mimari spesifikasyonlara, kod inceleme kültürüne ve kesintisiz derin çalışma bloklarına inanıyoruz.
+          </p>
+        </div>
+
+        <div class="principles-grid">
+          <div class="principle-cell">
+            <span class="t-mono" style="color: var(--accent-text); font-weight: 700;">KÜLTÜR 01</span>
+            <h3 class="t-h3">%100 Uzaktan &amp; Asenkron Odak</h3>
+            <p class="t-body">Gereksiz durum toplantıları yapmayız. Yazılı mimari karar kayıtları (ADR), net PR açıklamaları ve 2 haftalık sprint demolarıyla ilerleriz.</p>
+          </div>
+          <div class="principle-cell">
+            <span class="t-mono" style="color: var(--accent-text); font-weight: 700;">KÜLTÜR 02</span>
+            <h3 class="t-h3">Özgeçmiş Değil, Gerçek Üretim Kanıtı</h3>
+            <p class="t-body">Sertifika listelerinden çok yazdığınız bir CSS token mimarisine, çözdüğünüz bir erişilebilirlik sorununa veya açık kaynak katkılarınıza bakarız.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Açık Roller Akordeonu + Başvuru Formu -->
+    <section class="editorial-section" id="basvuru-formu">
+      <div class="shell grid-12" style="align-items: start;">
+        <!-- Sol 5 Sütun: Açık Uzmanlık Rolleri -->
+        <div style="grid-column: span 12;" class="career-left-col">
+          <style>
+            @media (min-width: 960px) {
+              .career-left-col { grid-column: span 5 !important; }
+              .career-right-col { grid-column: span 7 !important; }
+            }
+          </style>
+          <span class="spec-kicker">02 · AÇIK İŞ BİRLİĞİ ROLLERİ</span>
+          <h2 class="t-h2" style="margin-top: 0.65rem; margin-bottom: 1.25rem;">Aktif Yetenek Havuzu</h2>
+
+          <div class="roles-stack">
+            <div class="role-item">
+              <button type="button" class="role-trigger" aria-expanded="true" aria-controls="rol-panel-1">
+                <div>
+                  <span class="t-mono" style="color: var(--accent-text); display: block;">ROL-01 · UZAKTAN / SPRİNT BAZLI</span>
+                  <strong class="t-h3" style="font-size: 1.08rem;">Kıdemli Ön Yüz &amp; UI Mühendisi</strong>
+                </div>
+                <span class="t-mono" style="font-size: 1.2rem;" data-role-chevron aria-hidden="true">−</span>
+              </button>
+              <div class="role-panel" id="rol-panel-1">
+                <p class="t-body" style="font-size: 0.9rem; margin-top: 0.75rem;">
+                  Semantik HTML5, modern CSS mimarisi, sıfır CLS ve erişilebilir DOM API'lerine hakim; React/TypeScript veya saf modüler web standartlarında üretim kalitesinde arayüz kodlayan mühendis.
+                </p>
+                <ul class="deliverable-checklist" style="margin-top: 0.75rem;">
+                  <li>Core Web Vitals (LCP, INP, CLS) optimizasyon deneyimi</li>
+                  <li>Klavye navigasyonu ve ARIA durum yönetimi titizliği</li>
+                </ul>
+                <button type="button" class="btn btn--outline btn--sm" style="margin-top: 1rem;" data-apply-role="Kıdemli Ön Yüz & UI Mühendisi">
+                  Bu Rolü Seç &amp; Başvur &rarr;
+                </button>
+              </div>
+            </div>
+
+            <div class="role-item">
+              <button type="button" class="role-trigger" aria-expanded="false" aria-controls="rol-panel-2">
+                <div>
+                  <span class="t-mono" style="color: var(--accent-text); display: block;">ROL-02 · UZAKTAN / PROJE BAZLI</span>
+                  <strong class="t-h3" style="font-size: 1.08rem;">Tasarım Sistemleri &amp; Ürün Tasarımcısı</strong>
+                </div>
+                <span class="t-mono" style="font-size: 1.2rem;" data-role-chevron aria-hidden="true">+</span>
+              </button>
+              <div class="role-panel" id="rol-panel-2" hidden>
+                <p class="t-body" style="font-size: 0.9rem; margin-top: 0.75rem;">
+                  Figma Variables ile CSS Custom Properties arasındaki birebir eşlemeyi kurabilen, asimetrik editoryal düzen ve yüksek veri yoğunluklu SaaS arayüzlerinde deneyimli sistem tasarımcısı.
+                </p>
+                <ul class="deliverable-checklist" style="margin-top: 0.75rem;">
+                  <li>3 katmanlı token sistemi ve çoklu tema kurgusu</li>
+                  <li>Boş, hata ve yükleme durumlarını eksiksiz tasarlama disiplini</li>
+                </ul>
+                <button type="button" class="btn btn--outline btn--sm" style="margin-top: 1rem;" data-apply-role="Tasarım Sistemleri & Ürün Tasarımcısı">
+                  Bu Rolü Seç &amp; Başvur &rarr;
+                </button>
+              </div>
+            </div>
+
+            <div class="role-item">
+              <button type="button" class="role-trigger" aria-expanded="false" aria-controls="rol-panel-3">
+                <div>
+                  <span class="t-mono" style="color: var(--accent-text); display: block;">ROL-03 · AÇIK BAŞVURU</span>
+                  <strong class="t-h3" style="font-size: 1.08rem;">Teknik SVG &amp; Etkileşim Tasarımcısı</strong>
+                </div>
+                <span class="t-mono" style="font-size: 1.2rem;" data-role-chevron aria-hidden="true">+</span>
+              </button>
+              <div class="role-panel" id="rol-panel-3" hidden>
+                <p class="t-body" style="font-size: 0.9rem; margin-top: 0.75rem;">
+                  Karmaşık yazılım mimarilerini anlaşılır vektörel diyagramlara dönüştüren, 60 FPS performans sınırları içinde anlamlı mikro-etkileşimler kurgulayan yaratıcı teknoloji uzmanı.
+                </p>
+                <button type="button" class="btn btn--outline btn--sm" style="margin-top: 1rem;" data-apply-role="Teknik SVG & Etkileşim Tasarımcısı">
+                  Bu Rolü Seç &amp; Başvur &rarr;
+                </button>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Sağ 7 Sütun: Doğrulamalı Başvuru Formu -->
+        <div style="grid-column: span 12;" class="career-right-col">
+          <div class="studio-form-card">
+            <span class="spec-kicker">03 · YETENEK AĞI BAŞVURU FORMU</span>
+            <h2 class="t-h3" style="margin-top: 0.45rem; margin-bottom: 1rem;">Üretimlerinizi bizimle paylaşın</h2>
+
+            <form action="#" method="post" novalidate data-studio-form="career">
+              <div class="draft-status-bar">
+                <span data-draft-status>Yerel taslak koruması aktif · Verileriniz tarayıcınızda saklanır</span>
+                <button type="button" class="btn btn--outline btn--sm" style="padding: 0.2rem 0.55rem; font-size: 0.72rem;" data-draft-clear>Taslağı Sıfırla</button>
+              </div>
+
+              <div class="form-grid-2">
+                <div class="field-group">
+                  <label class="field-label" for="career-name">Ad Soyad</label>
+                  <input
+                    id="career-name"
+                    name="ad_soyad"
+                    type="text"
+                    autocomplete="name"
+                    class="field-input"
+                    placeholder="Örn: Deniz Kaya"
+                    data-validate="required"
+                    data-error-required="Lütfen adınızı ve soyadınızı girin."
+                  >
+                  <span class="field-error" aria-live="polite"></span>
+                </div>
+
+                <div class="field-group">
+                  <label class="field-label" for="career-email">E-posta Adresi</label>
+                  <input
+                    id="career-email"
+                    name="eposta"
+                    type="email"
+                    autocomplete="email"
+                    class="field-input"
+                    placeholder="deniz@ornek.com"
+                    data-validate="required email"
+                    data-error-required="İletişim için e-posta adresiniz zorunludur."
+                  >
+                  <span class="field-error" aria-live="polite"></span>
+                </div>
+              </div>
+
+              <div class="form-grid-2">
+                <div class="field-group">
+                  <label class="field-label" for="career-role">Uzmanlık Disiplini</label>
+                  <select
+                    id="career-role"
+                    name="pozisyon"
+                    class="field-select"
+                    data-validate="required"
+                    data-error-required="Lütfen başvurduğunuz uzmanlık rolünü seçin."
+                  >
+                    <option value="Kıdemli Ön Yüz & UI Mühendisi">Kıdemli Ön Yüz &amp; UI Mühendisi</option>
+                    <option value="Tasarım Sistemleri & Ürün Tasarımcısı">Tasarım Sistemleri &amp; Ürün Tasarımcısı</option>
+                    <option value="Teknik SVG & Etkileşim Tasarımcısı">Teknik SVG &amp; Etkileşim Tasarımcısı</option>
+                    <option value="Açık İş Birliği / Bağımsız Danışman">Açık İş Birliği / Bağımsız Danışman</option>
+                  </select>
+                  <span class="field-error" aria-live="polite"></span>
+                </div>
+
+                <div class="field-group">
+                  <label class="field-label" for="career-portfolio">
+                    <span>GitHub / Portfolyo URL</span>
+                  </label>
+                  <input
+                    id="career-portfolio"
+                    name="portfolyo"
+                    type="url"
+                    class="field-input"
+                    placeholder="https://github.com/kullanici"
+                    data-validate="required url"
+                    data-error-required="İnceleyebileceğimiz bir GitHub veya çalışma bağlantısı paylaşın."
+                  >
+                  <span class="field-error" aria-live="polite"></span>
+                </div>
+              </div>
+
+              <div class="field-group">
+                <label class="field-label" for="career-model">
+                  <span>Tercih Edilen Çalışma Modeli</span>
+                  <span class="field-optional">OPSİYONEL</span>
+                </label>
+                <select id="career-model" name="model" class="field-select">
+                  <option value="Sprint Bazlı Bağımsız Uzman">Sprint Bazlı Bağımsız Uzman (Uzaktan)</option>
+                  <option value="Yarı Zamanlı Sürekli Katkı">Yarı Zamanlı Sürekli Katkı</option>
+                  <option value="Tam Zamanlı Çekirdek Ekip">Tam Zamanlı Çekirdek Ekip</option>
+                </select>
+                <span class="field-error" aria-live="polite"></span>
+              </div>
+
+              <div class="field-group">
+                <label class="field-label" for="career-summary">Gurur Duyduğunuz Bir Teknik Çözüm veya Üretim Notu</label>
+                <textarea
+                  id="career-summary"
+                  name="ozet"
+                  class="field-textarea"
+                  placeholder="İnşa ettiğiniz bir tasarım sistemi, çözdüğünüz zorlu bir ön yüz performans problemi veya rolünüzle ilgili kısa yaklaşımınız..."
+                  data-validate="required min20"
+                  data-error-required="Lütfen çalışmalarınız hakkında kısa bir teknik not ekleyin."
+                ></textarea>
+                <span class="field-error" aria-live="polite"></span>
+              </div>
+
+              <div class="field-group">
+                <label class="checkbox-row">
+                  <input
+                    type="checkbox"
+                    name="onay"
+                    value="evet"
+                    data-validate="required"
+                    data-error-required="Başvuruyu tamamlamak için iletişim onay kutusunu işaretleyin."
+                  >
+                  <span>Paylaştığım portfolyo ve iletişim bilgilerinin YSNDESİGN yetenek ağı değerlendirmesi kapsamında incelenmesini onaylıyorum.</span>
+                </label>
+                <span class="field-error" aria-live="polite"></span>
+              </div>
+
+              <div style="display: flex; justify-content: flex-end; margin-top: 0.5rem;">
+                <button type="submit" class="btn btn--primary">Başvuru Paketini Oluştur &rarr;</button>
+              </div>
+            </form>
+
+            <!-- Gönderim Özeti ve Doğrudan İletim Kutusu -->
+            <div class="brief-summary-box" data-brief-summary-box="career" hidden>
+              <span class="spec-kicker">BAŞVURU ÖZETİ HAZIR</span>
+              <p class="t-body" style="font-size: 0.88rem; margin-top: 0.4rem;">
+                Yapılandırılmış başvuru özetiniz aşağıda üretildi. Tek tıkla panoya kopyalayabilir veya varsayılan e-posta istemcinizle doğrudan stüdyoya iletebilirsiniz.
+              </p>
+              <pre class="brief-summary-pre" data-brief-summary-pre></pre>
+              <div style="display: flex; flex-wrap: wrap; gap: 0.6rem;">
+                <button type="button" class="btn btn--primary btn--sm" data-summary-copy>Özeti Panoya Kopyala</button>
+                <a href="mailto:info@ysndesign.com" class="btn btn--signal btn--sm" data-summary-mailto>E-posta İstemcisinde Gönder &rarr;</a>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="shell">
+      <div class="footer-grid">
+        <div>
+          <a href="index.html" class="brand-mark">
+            <span class="brand-mark__glyph" aria-hidden="true">Y</span>
+            <span>YSNDESİGN</span>
+          </a>
+          <p class="t-body" style="margin-top: 0.85rem; font-size: 0.92rem;">
+            Yasin Ulaş liderliğinde; dijital ürünler, tasarım sistemleri ve yüksek performanslı ön yüz yazılım mimarileri üreten bağımsız tasarım mühendisliği stüdyosu.
+          </p>
+          <div style="margin-top: 1rem;">
+            <span class="status-pill" data-studio-status>
+              <span class="status-pill__dot" aria-hidden="true"></span>
+              <span data-studio-status-text>IST --:-- · Stüdyo Durumu</span>
+            </span>
+          </div>
+        </div>
+
+        <div>
+          <span class="t-mono" style="font-weight: 700; color: var(--ink-primary);">MİMARİ DİZİN</span>
+          <ul class="footer-nav-list">
+            <li><a href="index.html">Anasayfa</a></li>
+            <li><a href="projelerimiz.html">Projelerimiz</a></li>
+            <li><a href="hizmetler.html">Hizmetler</a></li>
+            <li><a href="hakkimizda.html">Hakkımızda</a></li>
+            <li><a href="bizimle-calisin.html">Bizimle Çalışın</a></li>
+            <li><a href="iletisim.html">İletişim &amp; Brif</a></li>
+          </ul>
+        </div>
+
+        <div>
+          <span class="t-mono" style="font-weight: 700; color: var(--ink-primary);">DOĞRUDAN TEMAS</span>
+          <p class="t-body" style="margin-top: 0.75rem; font-size: 0.9rem;">
+            Müşteri projeleri ve kapsam teklifleri için İletişim sayfamızdaki teknik brif aracını kullanabilirsiniz.
+          </p>
+          <div style="margin-top: 1rem; display: flex; flex-wrap: wrap; gap: 0.6rem;">
+            <a href="iletisim.html#teklif-formu" class="btn btn--signal btn--sm">Müşteri Teklif Formu &rarr;</a>
+            <a href="mailto:info@ysndesign.com" class="btn btn--outline btn--sm">info@ysndesign.com</a>
+          </div>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <span>&copy; <span data-current-year>2026</span> YSNDESİGN · Tasarım &amp; Yazılım Mimarisi Stüdyosu. Tüm hakları saklıdır.</span>
+        <span class="t-mono">SIFIR ŞABLON · WCAG AA+ · İSTANBUL / TR</span>
+      </div>
+    </div>
+  </footer>
+
+  <script type="module" src="/src/js/main.js"></script>
+</body>
+</html>

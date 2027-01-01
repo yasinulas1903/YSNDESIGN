@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 630" width="1200" height="630">
+  <rect width="1200" height="630" fill="#141312"/>
+  <g stroke="#252320" stroke-width="1">
+    <line x1="80" y1="0" x2="80" y2="630"/>
+    <line x1="420" y1="0" x2="420" y2="630"/>
+    <line x1="780" y1="0" x2="780" y2="630"/>
+    <line x1="1120" y1="0" x2="1120" y2="630"/>
+    <line x1="0" y1="90" x2="1200" y2="90"/>
+    <line x1="0" y1="540" x2="1200" y2="540"/>
+  </g>
+  <rect x="80" y="90" width="16" height="16" fill="#B9D938"/>
+  <text x="112" y="104" fill="#B9D938" font-family="monospace" font-size="18" letter-spacing="3">YSNDESİGN // MİMARİ &amp; ARAYÜZ STÜDYOSU</text>
+  <text x="80" y="270" fill="#F7F5F0" font-family="system-ui, -apple-system, sans-serif" font-size="68" font-weight="800" letter-spacing="-2">Kodunuz Kadar Temiz</text>
+  <text x="80" y="352" fill="#F7F5F0" font-family="system-ui, -apple-system, sans-serif" font-size="68" font-weight="800" letter-spacing="-2">ve Ölçeklenebilir Arayüzler.</text>
+  <text x="80" y="430" fill="#A39E93" font-family="system-ui, -apple-system, sans-serif" font-size="26" font-weight="400">Tasarım Sistemleri · Önyüz Mühendisliği · Tam Yığın Ürün Mimarisi</text>
+  <g transform="translate(820, 150)">
+    <rect x="0" y="0" width="260" height="260" fill="none" stroke="#3D3B37" stroke-width="1.5"/>
+    <rect x="24" y="24" width="212" height="64" fill="#1D1C19" stroke="#B9D938" stroke-width="1.5"/>
+    <rect x="24" y="108" width="98" height="128" fill="#1D1C19" stroke="#57534E" stroke-width="1"/>
+    <rect x="138" y="108" width="98" height="128" fill="#1D1C19" stroke="#57534E" stroke-width="1"/>
+    <circle cx="216" cy="56" r="8" fill="#B9D938"/>
+  </g>
+  <text x="80" y="576" fill="#78736A" font-family="monospace" font-size="16">CLS 0.00  |  60 FPS COMPOSITOR  |  WCAG AA+  |  YASİN ULAŞ</text>
+</svg>

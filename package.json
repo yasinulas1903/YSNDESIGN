@@ -1,0 +1,17 @@
+{
+  "name": "ysndesign",
+  "version": "1.0.0",
+  "private": true,
+  "description": "YSNDESİGN — Dijital ürün, tasarım sistemleri ve ölçeklenebilir yazılım mimarisi stüdyosu.",
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "preview": "vite preview --port 4173"
+  },
+  "author": "Yasin Ulaş",
+  "license": "MIT",
+  "devDependencies": {
+    "vite": "^6.2.0"
+  }
+}

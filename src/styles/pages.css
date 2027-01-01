@@ -1,0 +1,1096 @@
+/* ==========================================================================
+   YSNDESİGN — Sayfaya Özel Bespoke Kompozisyonlar ve İnteraktif Modüller
+   ========================================================================== */
+
+/* --------------------------------------------------------------------------
+   1. ANASAYFA — ASİMETRİK HERO & CANLI MİMARİ KATMAN DENETÇİSİ
+   -------------------------------------------------------------------------- */
+.hero-editorial {
+  padding-block: clamp(2.5rem, 6vw, 5.25rem);
+  border-bottom: 1px solid var(--border-hairline);
+}
+
+.hero-grid {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: clamp(2rem, 4vw, 3.5rem);
+  align-items: start;
+}
+
+@media (min-width: 1024px) {
+  .hero-grid {
+    grid-template-columns: 7fr 5fr;
+    align-items: stretch;
+  }
+}
+
+.hero-copy {
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  gap: 2rem;
+}
+
+.hero-meta-bar {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 0.75rem 1.25rem;
+}
+
+.hero-actions {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 0.75rem;
+  margin-top: 0.5rem;
+}
+
+.hero-metrics-strip {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 1rem;
+  padding-top: 1.75rem;
+  border-top: 1px solid var(--border-hairline);
+}
+
+.metric-cell__val {
+  display: block;
+  font-family: var(--p-font-mono);
+  font-size: clamp(1.25rem, 2.2vw, 1.75rem);
+  font-weight: 700;
+  letter-spacing: -0.03em;
+  font-variant-numeric: tabular-nums;
+  color: var(--ink-primary);
+}
+
+.metric-cell__label {
+  display: block;
+  margin-top: 0.2rem;
+  font-size: 0.8rem;
+  color: var(--ink-muted);
+  line-height: 1.35;
+}
+
+/* Sağ Sütun: Canlı SVG Mimari Blueprint Denetçisi */
+.blueprint-card {
+  background-color: var(--surface-sheet);
+  border: 1px solid var(--border-hairline);
+  border-radius: var(--p-radius-structural);
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  overflow: hidden;
+}
+
+.blueprint-card__bar {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0.5rem;
+  padding: 0.7rem 1rem;
+  border-bottom: 1px solid var(--border-hairline);
+  background-color: var(--surface-subtle);
+}
+
+.xray-tabs {
+  display: inline-flex;
+  gap: 0.25rem;
+  background-color: var(--surface-canvas);
+  padding: 0.2rem;
+  border-radius: var(--p-radius-control);
+  border: 1px solid var(--border-hairline);
+}
+
+.xray-tab {
+  border: 0;
+  background: transparent;
+  padding: 0.25rem 0.6rem;
+  font-family: var(--p-font-mono);
+  font-size: 0.72rem;
+  font-weight: 600;
+  border-radius: 4px;
+  cursor: pointer;
+  color: var(--ink-muted);
+  transition: background-color var(--dur-fast) var(--ease-out), color var(--dur-fast) var(--ease-out);
+}
+
+.xray-tab[aria-selected="true"] {
+  background-color: var(--ink-primary);
+  color: var(--ink-inverse);
+}
+
+.blueprint-stage {
+  position: relative;
+  padding: 1.25rem;
+  min-height: 19rem;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background-image:
+    linear-gradient(to right, color-mix(in srgb, var(--border-hairline) 45%, transparent) 1px, transparent 1px),
+    linear-gradient(to bottom, color-mix(in srgb, var(--border-hairline) 45%, transparent) 1px, transparent 1px);
+  background-size: 24px 24px;
+}
+
+.blueprint-stage svg {
+  width: 100%;
+  height: auto;
+}
+
+.blueprint-stage[data-view="tokens"] .bp-layer-wire,
+.blueprint-stage[data-view="wire"] .bp-layer-tokens {
+  opacity: 0.16;
+}
+
+.bp-layer-surface,
+.bp-layer-wire,
+.bp-layer-tokens {
+  transition: opacity var(--dur-ui) var(--ease-out), transform var(--dur-ui) var(--ease-out);
+}
+
+.blueprint-stage[data-view="wire"] .bp-layer-surface {
+  opacity: 0.22;
+}
+
+.blueprint-card__foot {
+  padding: 0.75rem 1rem;
+  border-top: 1px solid var(--border-hairline);
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0.75rem;
+  font-family: var(--p-font-mono);
+  font-size: 0.73rem;
+  color: var(--ink-muted);
+}
+
+/* --------------------------------------------------------------------------
+   2. STÜDYO TEZİ / KARŞIT DURUŞ MATRİSİ (Point of View)
+   -------------------------------------------------------------------------- */
+.pov-matrix {
+  display: grid;
+  grid-template-columns: 1fr;
+  border: 1px solid var(--border-hairline);
+  background-color: var(--surface-sheet);
+}
+
+@media (min-width: 860px) {
+  .pov-matrix {
+    grid-template-columns: 1fr 1fr;
+  }
+}
+
+.pov-col {
+  padding: clamp(1.5rem, 3vw, 2.5rem);
+}
+
+.pov-col--rejected {
+  background-color: var(--surface-canvas);
+  border-bottom: 1px solid var(--border-hairline);
+}
+
+@media (min-width: 860px) {
+  .pov-col--rejected {
+    border-bottom: 0;
+    border-right: 1px solid var(--border-hairline);
+  }
+}
+
+.pov-list {
+  list-style: none;
+  padding: 0;
+  margin: 1.25rem 0 0;
+  display: flex;
+  flex-direction: column;
+  gap: 0.9rem;
+}
+
+.pov-list li {
+  display: grid;
+  grid-template-columns: 1.5rem 1fr;
+  gap: 0.5rem;
+  font-size: 0.94rem;
+  line-height: 1.55;
+  color: var(--ink-secondary);
+}
+
+.pov-marker {
+  font-family: var(--p-font-mono);
+  font-weight: 700;
+}
+
+.pov-marker--no {
+  color: var(--status-err-text);
+}
+
+.pov-marker--yes {
+  color: var(--accent-text);
+}
+
+/* --------------------------------------------------------------------------
+   3. SCROLL-DRIVEN MÜHENDİSLİK SAHNESİ (Scroll-Scrubbed Blueprint World)
+   -------------------------------------------------------------------------- */
+.scroll-architecture {
+  position: relative;
+  border-bottom: 1px solid var(--border-hairline);
+  background-color: var(--surface-inverse);
+  color: var(--ink-inverse);
+}
+
+.scroll-arch__track {
+  position: relative;
+}
+
+@media (min-width: 960px) {
+  .scroll-arch__track[data-scrub-ready="true"] {
+    min-height: 290vh;
+  }
+}
+
+.scroll-arch__sticky {
+  padding-block: clamp(3rem, 6vw, 4.5rem);
+}
+
+@media (min-width: 960px) {
+  .scroll-arch__track[data-scrub-ready="true"] .scroll-arch__sticky {
+    position: sticky;
+    top: var(--nav-height);
+    min-height: calc(100vh - var(--nav-height));
+    display: flex;
+    align-items: center;
+  }
+}
+
+.scroll-arch__layout {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 2rem;
+  align-items: center;
+}
+
+@media (min-width: 960px) {
+  .scroll-arch__layout {
+    grid-template-columns: 5fr 7fr;
+    gap: 3rem;
+  }
+}
+
+.arch-steps {
+  display: flex;
+  flex-direction: column;
+  gap: 0.75rem;
+  margin-top: 1.5rem;
+}
+
+.arch-step-btn {
+  text-align: left;
+  background-color: rgba(255, 255, 255, 0.03);
+  border: 1px solid rgba(255, 255, 255, 0.12);
+  color: inherit;
+  padding: 1rem 1.15rem;
+  border-radius: var(--p-radius-structural);
+  cursor: pointer;
+  transition:
+    background-color var(--dur-fast) var(--ease-out),
+    border-color var(--dur-fast) var(--ease-out),
+    transform var(--dur-press) var(--ease-out);
+}
+
+[data-theme="dark"] .arch-step-btn {
+  background-color: rgba(18, 18, 16, 0.04);
+  border-color: rgba(18, 18, 16, 0.16);
+}
+
+.arch-step-btn.is-active {
+  border-color: var(--p-signal-400);
+  background-color: rgba(185, 217, 56, 0.11);
+}
+
+[data-theme="dark"] .arch-step-btn.is-active {
+  border-color: var(--p-ink-950);
+  background-color: rgba(185, 217, 56, 0.35);
+}
+
+.arch-step-btn__head {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0.75rem;
+  font-weight: 700;
+  font-size: 0.96rem;
+}
+
+.arch-step-btn__desc {
+  margin-top: 0.4rem;
+  font-size: 0.85rem;
+  line-height: 1.5;
+  opacity: 0.82;
+}
+
+.arch-viewport {
+  position: relative;
+  border: 1px solid rgba(255, 255, 255, 0.16);
+  background-color: #161614;
+  color: #F5F2EB;
+  padding: 1.5rem;
+  border-radius: var(--p-radius-structural);
+  overflow: hidden;
+}
+
+.arch-progress-rail {
+  height: 3px;
+  background-color: rgba(255, 255, 255, 0.12);
+  margin-bottom: 1.25rem;
+  overflow: hidden;
+}
+
+.arch-progress-fill {
+  height: 100%;
+  width: 100%;
+  background-color: var(--p-signal-400);
+  transform-origin: left center;
+  transform: scaleX(0.25);
+  transition: transform 90ms linear;
+}
+
+.arch-svg-node {
+  opacity: 0.28;
+  transform: translateY(6px);
+  transition: opacity 260ms var(--ease-out), transform 260ms var(--ease-out);
+}
+
+.arch-svg-node.is-lit {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+/* --------------------------------------------------------------------------
+   4. VAKA ÇALIŞMALARI (ASİMETRİK ÖLÇEK DEĞİŞİMLİ EDİTORYAL VİTRİN)
+   -------------------------------------------------------------------------- */
+.filter-toolbar {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 1rem;
+  padding-bottom: 1.5rem;
+  margin-bottom: 2rem;
+  border-bottom: 1px solid var(--border-hairline);
+}
+
+.filter-group {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.45rem;
+}
+
+.filter-chip {
+  padding: 0.48rem 0.9rem;
+  font-size: 0.82rem;
+  font-weight: 700;
+  background-color: var(--surface-sheet);
+  color: var(--ink-secondary);
+  border: 1px solid var(--border-hairline);
+  border-radius: var(--p-radius-control);
+  cursor: pointer;
+  transition:
+    background-color var(--dur-fast) var(--ease-out),
+    color var(--dur-fast) var(--ease-out),
+    border-color var(--dur-fast) var(--ease-out),
+    transform var(--dur-press) var(--ease-out);
+}
+
+.filter-chip:active {
+  transform: scale(0.97);
+}
+
+.filter-chip[aria-pressed="true"] {
+  background-color: var(--ink-primary);
+  color: var(--ink-inverse);
+  border-color: var(--ink-primary);
+}
+
+/* Asimetrik Editoryal Vaka Gridi (Sıradan 3 eşit kutu yerine ölçek değişimi) */
+.cases-editorial-grid {
+  display: grid;
+  grid-template-columns: repeat(12, minmax(0, 1fr));
+  gap: clamp(1.25rem, 2.4vw, 2rem);
+}
+
+.case-card {
+  grid-column: span 12;
+  background-color: var(--surface-sheet);
+  border: 1px solid var(--border-hairline);
+  border-radius: var(--p-radius-structural);
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  overflow: hidden;
+  transition: border-color var(--dur-fast) var(--ease-out), transform var(--dur-ui) var(--ease-out);
+}
+
+@media (hover: hover) and (pointer: fine) {
+  .case-card:hover {
+    border-color: var(--ink-primary);
+  }
+}
+
+/* Ölçek ritmi: 1. kart geniş 12 sütun yatay split; 2. ve 3. kart 7/5 asimetrik; 4 ve 5. kart 5/7; 6. kart 12 veya 6 */
+@media (min-width: 920px) {
+  .case-card--featured {
+    grid-column: span 12;
+    display: grid;
+    grid-template-columns: 6fr 6fr;
+  }
+
+  .case-card--wide {
+    grid-column: span 7;
+  }
+
+  .case-card--narrow {
+    grid-column: span 5;
+  }
+
+  .case-card--half {
+    grid-column: span 6;
+  }
+}
+
+.case-card[hidden] {
+  display: none !important;
+}
+
+.case-card__visual {
+  background-color: #151513;
+  border-bottom: 1px solid var(--border-hairline);
+  padding: 1.25rem;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  aspect-ratio: 16 / 10;
+  overflow: hidden;
+}
+
+@media (min-width: 920px) {
+  .case-card--featured .case-card__visual {
+    border-bottom: 0;
+    border-right: 1px solid var(--border-hairline);
+    aspect-ratio: auto;
+    min-height: 21rem;
+  }
+}
+
+.case-card__visual svg {
+  width: 100%;
+  height: 100%;
+  max-height: 16rem;
+}
+
+.case-card__body {
+  padding: clamp(1.25rem, 2.5vw, 1.85rem);
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  gap: 1.25rem;
+  flex-grow: 1;
+}
+
+.case-card__top {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0.75rem;
+}
+
+.case-card__metrics {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 0.75rem;
+  padding-block: 0.85rem;
+  border-top: 1px solid var(--border-hairline);
+  border-bottom: 1px solid var(--border-hairline);
+}
+
+.case-metric__num {
+  display: block;
+  font-family: var(--p-font-mono);
+  font-weight: 700;
+  font-size: 0.92rem;
+  font-variant-numeric: tabular-nums;
+  color: var(--ink-primary);
+}
+
+.case-metric__lbl {
+  display: block;
+  font-size: 0.73rem;
+  color: var(--ink-muted);
+}
+
+.tag-list {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.4rem;
+}
+
+.tech-tag {
+  font-family: var(--p-font-mono);
+  font-size: 0.72rem;
+  padding: 0.2rem 0.55rem;
+  background-color: var(--surface-canvas);
+  border: 1px solid var(--border-hairline);
+  border-radius: var(--p-radius-structural);
+  color: var(--ink-secondary);
+}
+
+.case-card__footer {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0.75rem;
+}
+
+/* --------------------------------------------------------------------------
+   5. VAKA DETAY ÇEKMECESİ (SLIDE-OVER CASE STUDY DRAWER)
+   -------------------------------------------------------------------------- */
+.case-drawer-backdrop {
+  position: fixed;
+  inset: 0;
+  z-index: 300;
+  background-color: var(--surface-overlay);
+  opacity: 0;
+  visibility: hidden;
+  transition:
+    opacity var(--dur-drawer-exit) var(--ease-out),
+    visibility var(--dur-drawer-exit) var(--ease-out);
+}
+
+.case-drawer-backdrop.is-open {
+  opacity: 1;
+  visibility: visible;
+  transition:
+    opacity var(--dur-drawer) var(--ease-out),
+    visibility var(--dur-drawer) var(--ease-out);
+}
+
+.case-drawer {
+  position: fixed;
+  top: 0;
+  right: 0;
+  bottom: 0;
+  left: auto;
+  margin: 0;
+  padding: 0;
+  max-width: none;
+  max-height: none;
+  height: 100dvh;
+  border: 0;
+  border-left: 1px solid var(--border-hairline);
+  z-index: 301;
+  width: min(44rem, 100vw);
+  background-color: var(--surface-sheet);
+  color: var(--ink-primary);
+  box-shadow: var(--shadow-drawer);
+  display: flex;
+  flex-direction: column;
+  transform: translateX(100%);
+  visibility: hidden;
+  transition:
+    transform var(--dur-drawer-exit) var(--ease-drawer),
+    visibility var(--dur-drawer-exit) var(--ease-drawer);
+}
+
+.case-drawer::backdrop {
+  background: transparent;
+}
+
+.case-drawer.is-open {
+  transform: translateX(0);
+  visibility: visible;
+  transition:
+    transform var(--dur-drawer) var(--ease-drawer),
+    visibility var(--dur-drawer) var(--ease-drawer);
+}
+
+.case-drawer__header {
+  padding: 1.15rem 1.5rem;
+  border-bottom: 1px solid var(--border-hairline);
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 1rem;
+  background-color: var(--surface-canvas);
+}
+
+.case-drawer__content {
+  padding: 1.5rem;
+  overflow-y: auto;
+  flex-grow: 1;
+  display: flex;
+  flex-direction: column;
+  gap: 1.5rem;
+}
+
+.case-drawer__visual {
+  background-color: #151513;
+  border: 1px solid var(--border-hairline);
+  padding: 1.25rem;
+  aspect-ratio: 16 / 9;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.case-drawer__visual svg {
+  width: 100%;
+  height: 100%;
+}
+
+.case-drawer__arch-list {
+  list-style: none;
+  padding: 0;
+  margin: 0.75rem 0 0;
+  display: flex;
+  flex-direction: column;
+  gap: 0.65rem;
+}
+
+.case-drawer__arch-list li {
+  padding: 0.75rem 0.95rem;
+  background-color: var(--surface-canvas);
+  border-left: 2px solid var(--accent-border);
+  font-size: 0.9rem;
+  color: var(--ink-secondary);
+}
+
+.case-drawer__footer {
+  padding: 1rem 1.5rem;
+  border-top: 1px solid var(--border-hairline);
+  background-color: var(--surface-canvas);
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0.75rem;
+}
+
+/* --------------------------------------------------------------------------
+   6. HİZMETLER — MİMARİ KATMAN İNCELEYİCİ & KAPSAM SİMÜLATÖRÜ
+   -------------------------------------------------------------------------- */
+.discipline-rows {
+  display: flex;
+  flex-direction: column;
+  border-top: 1px solid var(--border-hairline);
+}
+
+.discipline-row {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 1rem;
+  padding-block: clamp(1.5rem, 3vw, 2.35rem);
+  border-bottom: 1px solid var(--border-hairline);
+}
+
+@media (min-width: 900px) {
+  .discipline-row {
+    grid-template-columns: 2fr 4fr 6fr;
+    gap: 2rem;
+    align-items: start;
+  }
+}
+
+/* İnteraktif Katman İnceleyici */
+.layer-inspector {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 2rem;
+  background-color: var(--surface-sheet);
+  border: 1px solid var(--border-hairline);
+  padding: clamp(1.25rem, 3vw, 2.25rem);
+}
+
+@media (min-width: 960px) {
+  .layer-inspector {
+    grid-template-columns: 5fr 7fr;
+    align-items: center;
+  }
+}
+
+.layer-stack-diagram {
+  background-color: #141412;
+  padding: 1.5rem;
+  border: 1px solid var(--border-hairline);
+}
+
+.svg-stack-plate {
+  cursor: pointer;
+  transition: transform var(--dur-ui) var(--ease-out), opacity var(--dur-ui) var(--ease-out);
+}
+
+.svg-stack-plate[data-active="false"] {
+  opacity: 0.38;
+}
+
+.svg-stack-plate[data-active="true"] {
+  opacity: 1;
+  transform: translateY(-4px);
+}
+
+/* İnteraktif Kapsam & Sprint Simülatörü */
+.simulator-shell {
+  display: grid;
+  grid-template-columns: 1fr;
+  border: 1px solid var(--border-hairline);
+  background-color: var(--surface-sheet);
+}
+
+@media (min-width: 980px) {
+  .simulator-shell {
+    grid-template-columns: 7fr 5fr;
+  }
+}
+
+.simulator-controls {
+  padding: clamp(1.5rem, 3vw, 2.5rem);
+  display: flex;
+  flex-direction: column;
+  gap: 1.75rem;
+  border-bottom: 1px solid var(--border-hairline);
+}
+
+@media (min-width: 980px) {
+  .simulator-controls {
+    border-bottom: 0;
+    border-right: 1px solid var(--border-hairline);
+  }
+}
+
+.sim-option-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(13.5rem, 1fr));
+  gap: 0.65rem;
+  margin-top: 0.65rem;
+}
+
+.sim-radio-card,
+.sim-check-card {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  gap: 0.25rem;
+  padding: 0.85rem 1rem;
+  background-color: var(--surface-canvas);
+  border: 1px solid var(--border-hairline);
+  border-radius: var(--p-radius-control);
+  cursor: pointer;
+  text-align: left;
+  transition:
+    border-color var(--dur-fast) var(--ease-out),
+    background-color var(--dur-fast) var(--ease-out),
+    transform var(--dur-press) var(--ease-out);
+}
+
+.sim-radio-card:active,
+.sim-check-card:active {
+  transform: scale(0.985);
+}
+
+.sim-radio-card[aria-checked="true"],
+.sim-check-card[aria-pressed="true"] {
+  border-color: var(--accent-border);
+  background-color: var(--accent-surface);
+}
+
+.simulator-output {
+  padding: clamp(1.5rem, 3vw, 2.5rem);
+  background-color: var(--surface-canvas);
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  gap: 1.5rem;
+}
+
+.sprint-bars {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 0.35rem;
+  margin-block: 0.85rem;
+}
+
+.sprint-bar-seg {
+  padding: 0.5rem 0.55rem;
+  background-color: var(--surface-sheet);
+  border: 1px solid var(--border-hairline);
+  border-top: 3px solid var(--accent-border);
+}
+
+.deliverable-checklist {
+  list-style: none;
+  padding: 0;
+  margin: 0.65rem 0 0;
+  display: flex;
+  flex-direction: column;
+  gap: 0.45rem;
+  font-size: 0.86rem;
+  color: var(--ink-secondary);
+}
+
+.deliverable-checklist li::before {
+  content: "✓ ";
+  font-family: var(--p-font-mono);
+  font-weight: 700;
+  color: var(--accent-text);
+}
+
+/* --------------------------------------------------------------------------
+   7. FORMLAR, DOĞRULAMA (ZERO CLS), KARİYER AKORDEONU & HARİTA
+   -------------------------------------------------------------------------- */
+.roles-stack {
+  display: flex;
+  flex-direction: column;
+  border-top: 1px solid var(--border-hairline);
+}
+
+.role-item {
+  border-bottom: 1px solid var(--border-hairline);
+  background-color: var(--surface-sheet);
+}
+
+.role-trigger {
+  width: 100%;
+  padding: 1.25rem 1.35rem;
+  background: transparent;
+  border: 0;
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0.75rem;
+  cursor: pointer;
+  text-align: left;
+}
+
+.role-panel {
+  padding: 0 1.35rem 1.35rem;
+  border-top: 1px dashed var(--border-hairline);
+}
+
+.role-panel[hidden] {
+  display: none;
+}
+
+/* Form Sistemi — Rezerve Hata Slotu Sayesinde Sıfır Layout Shift (CLS = 0) */
+.studio-form-card {
+  background-color: var(--surface-sheet);
+  border: 1px solid var(--border-hairline);
+  padding: clamp(1.35rem, 3vw, 2.35rem);
+}
+
+.form-grid-2 {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 0.5rem 1.25rem;
+}
+
+@media (min-width: 680px) {
+  .form-grid-2 {
+    grid-template-columns: 1fr 1fr;
+  }
+}
+
+.field-group {
+  display: flex;
+  flex-direction: column;
+}
+
+.field-label {
+  display: flex;
+  align-items: baseline;
+  justify-content: space-between;
+  font-size: 0.84rem;
+  font-weight: 700;
+  margin-bottom: 0.35rem;
+  color: var(--ink-primary);
+}
+
+.field-optional {
+  font-family: var(--p-font-mono);
+  font-size: 0.7rem;
+  font-weight: 400;
+  color: var(--ink-muted);
+}
+
+.field-input,
+.field-select,
+.field-textarea {
+  width: 100%;
+  padding: 0.68rem 0.85rem;
+  background-color: var(--input-bg);
+  border: 1px solid var(--input-border);
+  border-radius: var(--p-radius-control);
+  font-size: 0.92rem;
+  color: var(--ink-primary);
+  transition: border-color var(--dur-fast) var(--ease-out);
+}
+
+.field-textarea {
+  resize: vertical;
+  min-height: 7.5rem;
+}
+
+.field-input:focus,
+.field-select:focus,
+.field-textarea:focus {
+  outline: none;
+  border-color: var(--input-focus);
+  box-shadow: 0 0 0 1px var(--input-focus);
+}
+
+.field-input[aria-invalid="true"],
+.field-select[aria-invalid="true"],
+.field-textarea[aria-invalid="true"] {
+  border-color: var(--status-err-text);
+}
+
+/* Rezerve Hata Yüksekliği: Hata belirdiğinde aşağıdaki butonlar 1px bile kaymaz! */
+.field-error {
+  min-height: 1.25rem;
+  margin-top: 0.22rem;
+  font-size: 0.76rem;
+  line-height: 1.25rem;
+  color: var(--status-err-text);
+}
+
+.checkbox-row {
+  display: flex;
+  align-items: flex-start;
+  gap: 0.65rem;
+  font-size: 0.85rem;
+  color: var(--ink-secondary);
+  cursor: pointer;
+}
+
+.checkbox-row input[type="checkbox"] {
+  margin-top: 0.22rem;
+  width: 1.05rem;
+  height: 1.05rem;
+  accent-color: var(--p-signal-600);
+  flex-shrink: 0;
+}
+
+.draft-status-bar {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0.5rem;
+  padding: 0.6rem 0.85rem;
+  margin-bottom: 1.25rem;
+  background-color: var(--surface-canvas);
+  border: 1px solid var(--border-hairline);
+  font-family: var(--p-font-mono);
+  font-size: 0.74rem;
+  color: var(--ink-muted);
+}
+
+.brief-summary-box {
+  margin-top: 1.5rem;
+  padding: 1.25rem;
+  background-color: var(--surface-canvas);
+  border: 1px solid var(--accent-border);
+}
+
+.brief-summary-box[hidden] {
+  display: none;
+}
+
+.brief-summary-pre {
+  margin: 0.75rem 0 1rem;
+  padding: 0.9rem;
+  background-color: var(--surface-sheet);
+  border: 1px solid var(--border-hairline);
+  font-family: var(--p-font-mono);
+  font-size: 0.76rem;
+  line-height: 1.55;
+  white-space: pre-wrap;
+  word-break: break-word;
+  max-height: 15rem;
+  overflow-y: auto;
+}
+
+/* İletişim Koordinat Satırları (Sabit genişlikli Kopyala butonu -> CLS = 0) */
+.coord-list {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+  display: flex;
+  flex-direction: column;
+  border-top: 1px solid var(--border-hairline);
+}
+
+.coord-row {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 1rem;
+  padding-block: 0.95rem;
+  border-bottom: 1px solid var(--border-hairline);
+}
+
+.copy-trigger {
+  min-width: 6.4rem;
+  padding: 0.38rem 0.65rem;
+  font-family: var(--p-font-mono);
+  font-size: 0.73rem;
+  font-weight: 600;
+  background-color: var(--surface-sheet);
+  border: 1px solid var(--border-hairline);
+  border-radius: var(--p-radius-control);
+  cursor: pointer;
+  text-align: center;
+  transition:
+    background-color var(--dur-fast) var(--ease-out),
+    border-color var(--dur-fast) var(--ease-out),
+    transform var(--dur-press) var(--ease-out);
+}
+
+.copy-trigger:active {
+  transform: scale(0.96);
+}
+
+.copy-trigger[data-copied="true"] {
+  border-color: var(--status-ok-text);
+  color: var(--status-ok-text);
+}
+
+/* Hakkımızda İlkeler & Yetkinlik Matrisi */
+.principles-grid {
+  display: grid;
+  grid-template-columns: 1fr;
+  border-top: 1px solid var(--border-hairline);
+  border-left: 1px solid var(--border-hairline);
+}
+
+@media (min-width: 760px) {
+  .principles-grid {
+    grid-template-columns: 1fr 1fr;
+  }
+}
+
+.principle-cell {
+  padding: clamp(1.5rem, 3vw, 2.25rem);
+  background-color: var(--surface-sheet);
+  border-right: 1px solid var(--border-hairline);
+  border-bottom: 1px solid var(--border-hairline);
+  display: flex;
+  flex-direction: column;
+  gap: 0.75rem;
+}
+
+/* 404 Sayfası */
+.fault-stage {
+  min-height: calc(100vh - var(--nav-height) - 14rem);
+  display: flex;
+  align-items: center;
+  padding-block: 4rem;
+}

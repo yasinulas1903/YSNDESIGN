@@ -1,0 +1,197 @@
+/* ==========================================================================
+   YSNDESİGN — Katmanlı Tasarım Token Mimarisi (Primitive -> Semantic -> Component)
+   ========================================================================== */
+
+:root {
+  /* ------------------------------------------------------------------------
+     1. PRIMITIVE TOKENS (Ham Renk, Ölçek ve Zamanlama Değerleri)
+     ------------------------------------------------------------------------ */
+  --p-paper-50: #FAF8F4;
+  --p-paper-100: #F4F1EA;
+  --p-paper-200: #EAE5DA;
+  --p-paper-300: #D8D1C3;
+  --p-paper-400: #BFB7A6;
+
+  --p-ink-950: #0E0E0D;
+  --p-ink-900: #161514;
+  --p-ink-800: #242220;
+  --p-ink-700: #383531;
+  --p-ink-600: #524E48;
+  --p-ink-500: #6B665E;
+  --p-ink-400: #918B81;
+  --p-ink-300: #B8B2A7;
+
+  /* YSNDESİGN İmza Teknik Zeytin / Asit-Limon Vurgusu (Mor/İndigo klişesinden arındırılmış) */
+  --p-signal-700: #48590C;
+  --p-signal-600: #5A6F11;
+  --p-signal-500: #78921B;
+  --p-signal-400: #B9D938;
+  --p-signal-300: #CEE863;
+  --p-signal-100: #ECF4C8;
+
+  /* Semantik Durum Primitifleri */
+  --p-emerald-700: #156845;
+  --p-emerald-400: #34D399;
+  --p-emerald-100: #DCFCE7;
+  --p-rust-700: #A62E19;
+  --p-rust-400: #F87171;
+  --p-rust-100: #FEE2E2;
+  --p-amber-700: #92560C;
+  --p-amber-400: #FBBF24;
+
+  /* Tipografi Aileleri */
+  --p-font-sans: 'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+  --p-font-serif: 'Newsreader', Georgia, 'Times New Roman', serif;
+  --p-font-mono: 'JetBrains Mono', ui-monospace, 'SFMono-Regular', Menlo, monospace;
+
+  /* Kasıtlı Köşe Yarıçap Sistemi (Uniform rounded-2xl yasağı) */
+  --p-radius-sharp: 0px;
+  --p-radius-structural: 2px;
+  --p-radius-control: 6px;
+  --p-radius-panel: 8px;
+  --p-radius-pill: 999px;
+
+  /* Boşluk Ölçeği */
+  --p-space-1: 0.25rem;
+  --p-space-2: 0.5rem;
+  --p-space-3: 0.75rem;
+  --p-space-4: 1rem;
+  --p-space-5: 1.25rem;
+  --p-space-6: 1.5rem;
+  --p-space-8: 2rem;
+  --p-space-10: 2.5rem;
+  --p-space-12: 3rem;
+  --p-space-16: 4rem;
+  --p-space-20: 5rem;
+  --p-space-24: 6rem;
+
+  /* Emil Kowalski Tasarım Mühendisliği Hareket Eğrileri ve Süreleri */
+  --ease-out: cubic-bezier(0.23, 1, 0.32, 1);
+  --ease-in-out: cubic-bezier(0.77, 0, 0.175, 1);
+  --ease-drawer: cubic-bezier(0.32, 0.72, 0, 1);
+
+  --dur-press: 130ms;
+  --dur-fast: 170ms;
+  --dur-ui: 220ms;
+  --dur-drawer: 300ms;
+  --dur-drawer-exit: 220ms;
+
+  /* ------------------------------------------------------------------------
+     2. SEMANTIC TOKENS — Varsayılan: Açık Editoryal Kağıt Teması
+     ------------------------------------------------------------------------ */
+  --surface-canvas: var(--p-paper-100);
+  --surface-sheet: var(--p-paper-50);
+  --surface-subtle: var(--p-paper-200);
+  --surface-inverse: var(--p-ink-900);
+  --surface-inverse-elevated: var(--p-ink-800);
+  --surface-overlay: rgba(14, 14, 13, 0.56);
+
+  --ink-primary: var(--p-ink-950);
+  --ink-secondary: var(--p-ink-700);
+  --ink-muted: var(--p-ink-600);
+  --ink-inverse: var(--p-paper-50);
+  --ink-inverse-muted: var(--p-ink-300);
+
+  --border-hairline: var(--p-paper-300);
+  --border-strong: var(--p-ink-900);
+  --border-inverse: var(--p-ink-700);
+
+  --accent-text: var(--p-signal-700);
+  --accent-signal: var(--p-signal-400);
+  --accent-surface: var(--p-signal-100);
+  --accent-border: var(--p-signal-600);
+
+  --status-ok-text: var(--p-emerald-700);
+  --status-ok-bg: var(--p-emerald-100);
+  --status-ok-dot: #16A34A;
+  --status-err-text: var(--p-rust-700);
+  --status-err-bg: var(--p-rust-100);
+  --status-closed-dot: var(--p-amber-700);
+
+  /* Yükselti Merdiveni (Sadece gerçekten yüzen katmanlarda gölge) */
+  --shadow-floating: 0 18px 42px -12px rgba(14, 14, 13, 0.18), 0 4px 12px -4px rgba(14, 14, 13, 0.08);
+  --shadow-drawer: -20px 0 56px -12px rgba(14, 14, 13, 0.28);
+
+  /* ------------------------------------------------------------------------
+     3. COMPONENT TOKENS
+     ------------------------------------------------------------------------ */
+  --nav-height: 4.25rem;
+  --container-max: 82rem;
+  --btn-primary-bg: var(--ink-primary);
+  --btn-primary-fg: var(--ink-inverse);
+  --btn-signal-bg: var(--p-signal-400);
+  --btn-signal-fg: var(--p-ink-950);
+  --input-bg: var(--surface-sheet);
+  --input-border: var(--border-hairline);
+  --input-focus: var(--ink-primary);
+  --card-bg: var(--surface-sheet);
+  --card-border: var(--border-hairline);
+}
+
+/* --------------------------------------------------------------------------
+   KARANLIK TEMA (Obsidyen / Teknik Baskı Yüzeyi)
+   -------------------------------------------------------------------------- */
+[data-theme="dark"] {
+  --surface-canvas: #10100F;
+  --surface-sheet: #171715;
+  --surface-subtle: #201F1C;
+  --surface-inverse: #F4F1EA;
+  --surface-inverse-elevated: #EAE5DA;
+  --surface-overlay: rgba(0, 0, 0, 0.72);
+
+  --ink-primary: #F5F2EB;
+  --ink-secondary: #C9C4B9;
+  --ink-muted: #9B9589;
+  --ink-inverse: #121210;
+  --ink-inverse-muted: #4B4842;
+
+  --border-hairline: #2C2A26;
+  --border-strong: #EAE5DA;
+  --border-inverse: #D8D1C3;
+
+  --accent-text: var(--p-signal-300);
+  --accent-signal: var(--p-signal-400);
+  --accent-surface: rgba(185, 217, 56, 0.12);
+  --accent-border: var(--p-signal-400);
+
+  --status-ok-text: var(--p-emerald-400);
+  --status-ok-bg: rgba(52, 211, 153, 0.12);
+  --status-ok-dot: var(--p-emerald-400);
+  --status-err-text: var(--p-rust-400);
+  --status-err-bg: rgba(248, 113, 113, 0.12);
+  --status-closed-dot: var(--p-amber-400);
+
+  --shadow-floating: 0 22px 48px -12px rgba(0, 0, 0, 0.65);
+  --shadow-drawer: -24px 0 64px -12px rgba(0, 0, 0, 0.75);
+
+  --btn-primary-bg: var(--p-paper-50);
+  --btn-primary-fg: var(--p-ink-950);
+  --input-bg: #141412;
+}
+
+/* --------------------------------------------------------------------------
+   VIEW TRANSITIONS API (Sayfalar Arası Kesintisiz Mimari Geçiş)
+   -------------------------------------------------------------------------- */
+@media (prefers-reduced-motion: no-preference) {
+  @view-transition {
+    navigation: auto;
+  }
+
+  ::view-transition-old(root) {
+    animation: vt-fade-out 150ms var(--ease-out) both;
+  }
+
+  ::view-transition-new(root) {
+    animation: vt-fade-in 210ms var(--ease-out) both;
+  }
+}
+
+@keyframes vt-fade-out {
+  from { opacity: 1; }
+  to { opacity: 0; }
+}
+
+@keyframes vt-fade-in {
+  from { opacity: 0; }
+  to { opacity: 1; }
+}
